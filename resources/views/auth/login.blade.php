@@ -59,7 +59,7 @@
 
                 <!-- Actions -->
                 <div class="flex flex-col sm:flex-row items-center justify-between">
-                    <a href="/password/reset" class="underline text-sm text-matcha hover:text-charcoal mb-3 sm:mb-0">Forgot your password?</a>
+                    <a href="{{ url('forgot-password') }}" class="underline text-sm text-matcha hover:text-charcoal mb-3 sm:mb-0">Forgot your password?</a>
                     <button type="submit" class="w-full sm:w-auto bg-matcha text-white px-6 py-3 rounded-xl font-semibold hover:shadow-lg transition-all">Log in</button>
                 </div>
 
